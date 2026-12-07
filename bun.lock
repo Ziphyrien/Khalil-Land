@@ -9,7 +9,7 @@
         "@astrojs/starlight": "^0.43.2",
         "@astrojs/starlight-tailwind": "^5.0.0",
         "@fontsource/cascadia-code": "5.3.0",
-        "@iconify-json/material-symbols": "^1.2.101",
+        "@iconify-json/material-symbols": "^1.2.102",
         "@iconify-json/mdi": "^1.2.3",
         "@iconify-json/ri": "^1.2.10",
         "@iconify-json/simple-icons": "^1.2.105",
@@ -238,7 +238,7 @@
 
     "@fontsource/cascadia-code": ["@fontsource/cascadia-code@5.3.0", "", {}, "sha512-XEGnkay3kCOAJXcrZqokezGlw1sATtpqOMOrBOuvYt6Bj6EaejU2BvO1q8AdWdNfDQ4AoYP/Zs30QRY5m9UEZw=="],
 
-    "@iconify-json/material-symbols": ["@iconify-json/material-symbols@1.2.101", "", { "dependencies": { "@iconify/types": "*" } }, "sha512-k2cOWfrsLM9TpCr34UZ34toSotApzFDxh+DX7tVk4EkqO2XhoiuDPs1oAbiZSJQQ3JHjhkS9kBlMFa36yYda0Q=="],
+    "@iconify-json/material-symbols": ["@iconify-json/material-symbols@1.2.102", "", { "dependencies": { "@iconify/types": "*" } }, "sha512-FBD5ikd8mEMCXRVekp271yQdoXrVNXyKHZwst1H8nY5LdB7C2nFJhvkLAl0y7QCrrC+PNxP4mXmpeVljl47q7Q=="],
 
     "@iconify-json/mdi": ["@iconify-json/mdi@1.2.3", "", { "dependencies": { "@iconify/types": "*" } }, "sha512-O3cLwbDOK7NNDf2ihaQOH5F9JglnulNDFV7WprU2dSoZu3h3cWH//h74uQAB87brHmvFVxIOkuBX2sZSzYhScg=="],
 
