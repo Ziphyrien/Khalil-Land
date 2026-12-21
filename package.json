@@ -28,7 +28,7 @@
     "@iconify/utils": "^3.1.8",
     "@tailwindcss/vite": "^4.3.5",
     "astro": "^7.4.8",
-    "remark-cjk-friendly": "2.3.4",
+    "remark-cjk-friendly": "2.3.5",
     "remark-cjk-friendly-gfm-strikethrough": "2.3.3",
     "sharp": "^0.35.6",
     "starlight-giscus": "1.2.0",
